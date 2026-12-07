@@ -1,0 +1,62 @@
+{
+  "zap": "2.17.1",
+  "responses": {
+    "/": {
+      "status": 200,
+      "final": "/",
+      "csp": true,
+      "frame": "DENY",
+      "cookie_flags": []
+    },
+    "/login": {
+      "status": 200,
+      "final": "/login",
+      "csp": true,
+      "frame": "DENY",
+      "cookie_flags": [
+        "Secure",
+        "HttpOnly",
+        "SameSite=Lax"
+      ]
+    },
+    "/search?q=Welcome": {
+      "status": 200,
+      "final": "/search?q=Welcome",
+      "csp": true,
+      "frame": "DENY",
+      "cookie_flags": []
+    },
+    "/echo?msg=Hello": {
+      "status": 200,
+      "final": "/echo?msg=Hello",
+      "csp": true,
+      "frame": "DENY",
+      "cookie_flags": []
+    },
+    "/profile": {
+      "status": 200,
+      "final": "/login",
+      "csp": true,
+      "frame": "DENY",
+      "cookie_flags": [
+        "Secure",
+        "HttpOnly",
+        "SameSite=Lax"
+      ]
+    }
+  },
+  "alerts": [
+    [
+      "Informational",
+      "Session Management Response Identified"
+    ],
+    [
+      "Informational",
+      "User Controllable HTML Element Attribute (Potential XSS)"
+    ],
+    [
+      "Low",
+      "Server Leaks Version Information via \"Server\" HTTP Response Header Field"
+    ]
+  ]
+}

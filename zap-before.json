@@ -1,0 +1,66 @@
+{
+  "zap": "2.17.1",
+  "responses": {
+    "/": {
+      "status": 200,
+      "final": "/",
+      "csp": false,
+      "frame": null,
+      "cookie_flags": []
+    },
+    "/login": {
+      "status": 200,
+      "final": "/login",
+      "csp": false,
+      "frame": null,
+      "cookie_flags": []
+    },
+    "/search?q=Welcome": {
+      "status": 200,
+      "final": "/search?q=Welcome",
+      "csp": false,
+      "frame": null,
+      "cookie_flags": []
+    },
+    "/echo?msg=Hello": {
+      "status": 200,
+      "final": "/echo?msg=Hello",
+      "csp": false,
+      "frame": null,
+      "cookie_flags": []
+    },
+    "/profile": {
+      "status": 200,
+      "final": "/login",
+      "csp": false,
+      "frame": null,
+      "cookie_flags": []
+    }
+  },
+  "alerts": [
+    [
+      "Informational",
+      "User Controllable HTML Element Attribute (Potential XSS)"
+    ],
+    [
+      "Low",
+      "Server Leaks Version Information via \"Server\" HTTP Response Header Field"
+    ],
+    [
+      "Low",
+      "X-Content-Type-Options Header Missing"
+    ],
+    [
+      "Medium",
+      "Absence of Anti-CSRF Tokens"
+    ],
+    [
+      "Medium",
+      "Content Security Policy (CSP) Header Not Set"
+    ],
+    [
+      "Medium",
+      "Missing Anti-clickjacking Header"
+    ]
+  ]
+}
